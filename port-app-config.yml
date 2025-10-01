@@ -1,0 +1,11 @@
+mappings:
+  - kind: repository
+    selector: .repositories[]
+    properties:
+      name: .name
+      readme: .readme.content
+  - kind: pull-request
+    selector: .pull_requests[]
+    properties:
+      title: .title
+      status: .state
